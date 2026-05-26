@@ -1,0 +1,9 @@
+node-v*.msi
+
+listatarefas/
+react-base/
+
+**/node_modules/
+**/build/
+
+api/data.json

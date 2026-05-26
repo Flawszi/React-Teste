@@ -1,0 +1,10 @@
+{
+  "name": "consumirapi-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API local simples para o projeto React consumirapi.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
